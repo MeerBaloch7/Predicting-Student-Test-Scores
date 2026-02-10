@@ -378,9 +378,9 @@ submission.csv → Upload to Kaggle
 
 ### Kaggle Competition Results
 
-- **Public Leaderboard:** [Your score]
-- **Private Leaderboard:** [Your score]
-- **Rank:** [Your rank] / [Total participants]
+- **Public Leaderboard:** [8.72656]
+- **Private Leaderboard:** [8.69852]
+- **Rank:** [1138] / [4317]
 
 ---
 
@@ -500,11 +500,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**[Your Name]**
+**[Meer Muhammad Baloch]**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Kaggle: [@yourusername](https://www.kaggle.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@MeerBaloch7](https://github.com/MeerBaloch7)
+- Kaggle: [@Meer Muhammad](https://www.kaggle.com/meermuhammad)
+- Email: meermuhammadbaloch07@gmail.com
 
 ---
 
@@ -548,3 +548,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Built with 🧠 for Kaggle Playground Series S6E1**
 
 </div>
+
